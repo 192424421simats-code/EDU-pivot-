@@ -1,0 +1,127 @@
+/* Games Container */
+.games-container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.games-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Tab Bar */
+.game-tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.game-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--border-glass);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-family: var(--font-main);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.game-tab:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-main);
+}
+
+.game-tab.active {
+  border-color: var(--neon-teal);
+  color: var(--neon-teal);
+  background: rgba(0, 240, 255, 0.08);
+}
+
+/* Game Area */
+.game-area {
+  padding: 2rem;
+}
+
+/* Score Board */
+.score-board {
+  padding: 1.5rem;
+}
+
+/* Mini Game wrapper */
+.mini-game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 0;
+}
+
+/* Snake canvas border */
+.mini-game canvas {
+  border: 1px solid rgba(0, 240, 255, 0.2);
+}
+
+/* Memory Grid */
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 0.5rem;
+}
+
+.memory-card {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-glass);
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  user-select: none;
+  transition: var(--transition);
+}
+
+.memory-card:hover {
+  background: rgba(0, 240, 255, 0.07);
+}
+
+.memory-card.flipped {
+  background: rgba(0, 240, 255, 0.1);
+  border-color: rgba(0, 240, 255, 0.35);
+}
+
+.memory-card.matched {
+  background: rgba(0, 240, 255, 0.18);
+  border-color: var(--neon-teal);
+  cursor: default;
+}
+
+/* Reaction Box */
+.reaction-box {
+  width: 320px;
+  height: 160px;
+  border-radius: 14px;
+  border: 1px solid var(--border-glass);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  user-select: none;
+}
